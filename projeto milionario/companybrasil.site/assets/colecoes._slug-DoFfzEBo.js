@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DGeXAQPT.js";var t=e(),n=({error:e})=>(0,t.jsxs)(`div`,{className:`container mx-auto p-12`,children:[`Erro: `,e.message]});export{n as errorComponent};

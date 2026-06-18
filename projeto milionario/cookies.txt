@@ -1,0 +1,7 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+companybrasil.site	TRUE	/	FALSE	1999999999	__cf_bm	J_T98hVrrSBBc0kwmu5WlCJbZfzF9DiNP08H9Gylyd4-1781771309.6199462-1.0.1.1-R8KvNTWLG6t3.2pgA19j7ovbQqJMLzL3DGDGoJC5.PP77nPq2hMqJvOqWj7hY3plG.XRV6pWb4AsEPBaqVQhkr3kx4OxnbmrXH4HJTnpV88UT1Mei7dZZriufrEvyyN0
+companybrasil.site	TRUE	/	FALSE	1999999999	SameSite	None
+bbgeysgtevbkdobevdfs.supabase.co	TRUE	/	FALSE	1999999999	__cf_bm	fw8bzptP4h3_lGAnyyUttxgl.1p3XWEgAOPHO0sl4vg-1781771379.786869-1.0.1.1-q.4t6srCiKpIULen5DKKlOhUapRmWJ0UBjmKrzMelq6IkiMtwtQjrXleDxNL3oc3T.8kHceiucy1_s_axUSgQIIUXldShpCpyEvEEuC4sxl2tQMVor.XMafCl5rcVv8z
+supabase.co	TRUE	/	FALSE	1999999999	SameSite	None
+

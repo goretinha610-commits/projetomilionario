@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DGeXAQPT.js";import{t}from"./link-DdMcTzb-.js";var n=e(),r=()=>(0,n.jsxs)(`div`,{className:`container mx-auto py-20 text-center`,children:[(0,n.jsx)(`h1`,{className:`text-2xl font-bold`,children:`Produto não encontrado`}),(0,n.jsx)(t,{to:`/`,className:`mt-4 inline-block text-primary underline`,children:`Voltar`})]});export{r as notFoundComponent};
